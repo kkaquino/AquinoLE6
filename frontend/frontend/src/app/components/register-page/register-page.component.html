@@ -1,0 +1,52 @@
+<div class="form-container">
+    <h2>Create Account</h2>
+    <p>Join our blogging community</p>
+    
+    <form name="form" (ngSubmit)="onSubmit()" #f="ngForm">
+        <div class="form-group">
+            <label for="username">Username</label>
+            <input
+                type="text"
+                name="username"
+                [(ngModel)]="form.username"
+                required
+                #username="ngModel">
+        </div>
+        
+        <div class="form-group">
+            <label for="password">Password</label>
+            <input
+                type="password"
+                name="password"
+                [(ngModel)]="form.password"
+                required
+                #password="ngModel">
+        </div>
+        
+        <div class="form-group">
+            <label for="firstName">First Name</label>
+            <input
+                type="text"
+                name="firstName"
+                [(ngModel)]="form.firstName"
+                required
+                #firstName="ngModel">
+        </div>
+        
+        <div class="form-group">
+            <label for="lastName">Last Name</label>
+            <input
+                type="text"
+                name="lastName"
+                [(ngModel)]="form.lastName"
+                required
+                #lastName="ngModel">
+        </div>
+        
+        <button type="submit">Create Account</button>
+    </form>
+
+    <div style="text-align: center; margin-top: 1rem;">
+        <p>Already have an account? <a routerLink="/login" style="color: #3498db; text-decoration: none;">Login here</a></p>
+    </div>
+</div>

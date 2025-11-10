@@ -1,0 +1,9 @@
+<div class="post-detail" *ngIf="post">
+    <h1 class="post-title">{{ post.title }}</h1>
+    <div class="post-meta">
+        by {{ post.firstName }} {{ post.lastName }} on {{ post.dateCreated | date:'medium' }}
+    </div>
+    <div class="post-body">
+        <p>{{ post.body }}</p>
+    </div>
+</div>

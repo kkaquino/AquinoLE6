@@ -1,0 +1,39 @@
+.post-detail-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+.post-detail-card {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 20px rgba(0,0,0,0.1);
+}
+
+.post-title {
+  color: #333;
+  font-size: 2em;
+  margin-bottom: 10px;
+}
+
+.post-meta {
+  color: #666;
+  font-size: 1em;
+  margin-bottom: 20px;
+  border-bottom: 1px solid #eee;
+  padding-bottom: 15px;
+}
+
+.post-body {
+  color: #333;
+  font-size: 1.1em;
+  line-height: 1.6;
+}
+
+.loading {
+  text-align: center;
+  font-size: 1.2em;
+  color: #666;
+  margin: 40px 0;
+}
